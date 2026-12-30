@@ -1,0 +1,24 @@
+/*group*/
+h1,h2{
+    color: blueviolet;
+}
+
+/*child*/
+.box > .done{
+    color: firebrick;
+}
+
+/*descentant*/
+.box li{
+    color: blue;
+}
+
+/*chaining*/
+li.done{
+    color: seagreen;
+}
+
+/*combining combiners*/
+ul p.done{
+    font-size: 0.5rem;
+}
